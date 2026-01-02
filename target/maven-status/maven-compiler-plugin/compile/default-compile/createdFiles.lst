@@ -1,0 +1,7 @@
+com\mycompany\model\Education.class
+com\mycompany\controller\AddCV.class
+com\mycompany\controller\CVServlet.class
+com\mycompany\model\Profile.class
+com\mycompany\dynamiccvapp\resources\JakartaEE10Resource.class
+com\mycompany\dynamiccvapp\JakartaRestConfiguration.class
+com\mycompany\model\Experience.class
