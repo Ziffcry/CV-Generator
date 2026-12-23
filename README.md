@@ -9,6 +9,10 @@ A web-based CV Generator developed as part of the Enterprise Programming (CSC584
 
 The project demonstrates the practical application of Java web development and enterprise programming concepts.
 
+## CV form
+
+![CV form with a profile photo upload, photo preview, contact fields and professional summary](docs/screenshots/cv-form.png)
+
 ## Project Objectives
 
 - Develop a functional web-based CV generator.
